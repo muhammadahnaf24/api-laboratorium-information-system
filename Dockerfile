@@ -16,4 +16,4 @@ COPY --from=builder /app/dist ./dist
 EXPOSE 3000
 
 # Jalankan skrip start dari file JS hasil kompilasi TypeScript
-CMD ["npm", "run", "start"]
+CMD ["npm", "run", "prod"]
