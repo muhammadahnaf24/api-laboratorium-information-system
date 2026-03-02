@@ -1,10 +1,11 @@
 version: "3.8"
 services:
   api-lis-prod:
+    image: api-lis-prod:1.0.0
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: api-lis-prod:1.0.0
+    container_name: api-lis-prod
     restart: always
     ports:
       - "3000:3000"
