@@ -9,8 +9,8 @@ export const validate = (schema: ZodObject<any>) => {
     } catch (error) {
       if (error instanceof ZodError) {
         return res.status(400).json({
-          response: { errors: error.issues },
           metadata: { message: "Validation Error", code: 400 },
+          response: { errors: error.issues },
         });
       }
       next(error);
