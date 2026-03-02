@@ -4,7 +4,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: api-lis-prod
+    container_name: api-lis-prod:1.0.0
     restart: always
     ports:
       - "3000:3000"
