@@ -1,14 +1,17 @@
 version: "3.8"
-
 services:
-  api-lis:
-    build: .
-    container_name: api-lis
-    restart: unless-stopped
+  api-lis-prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: api-lis-prod
+    restart: always
     ports:
       - "3000:3000"
+    environment:
+      - NODE_ENV=production
     env_file:
-      - .env.development
+      - .env.production
     networks:
       - lis-network
 

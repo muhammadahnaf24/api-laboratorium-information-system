@@ -1,0 +1,21 @@
+version: "3.8"
+services:
+  api-lis-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: api-lis-dev
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+    env_file:
+      - .env.development
+    volumes:
+      - ./src:/app/src
+    networks:
+      - lis-network-dev
+
+networks:
+  lis-network-dev:
+    driver: bridge
