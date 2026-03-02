@@ -13,7 +13,7 @@ COPY --from=builder /app/package*.json ./
 COPY --from=builder /app/node_modules ./node_modules
 COPY --from=builder /app/dist ./dist
 # Sertakan file env production
-COPY .env.production .env.production
+COPY .env.developemnt .env.development
 
 EXPOSE 3000
 
