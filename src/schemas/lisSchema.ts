@@ -21,6 +21,8 @@ export const HeaderLISSchema = z.object({
   lahir_tgl: z.string(),
   jnskelamin: z.string(),
   dokter_pengantar: z.string(),
+  user_release: z.string(),
+  id_practitioner: z.string(),
   ruang: z.string(),
   address: z.string(),
   tgl_periksa: z.string(),

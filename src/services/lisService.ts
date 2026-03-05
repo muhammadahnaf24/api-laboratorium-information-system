@@ -38,16 +38,18 @@ export const createLIS = async (data: IHeaderLIS) => {
       .input("lahir_tgl", data.lahir_tgl)
       .input("jnskelamin", data.jnskelamin)
       .input("dokter_pengantar", data.dokter_pengantar)
+      .input("user_release", data.user_release)
+      .input("id_practitioner", data.id_practitioner)
       .input("ruang", data.ruang)
       .input("address", data.address)
       .input("tgl_periksa", data.tgl_periksa)
       .input("selesai", data.selesai).query(`
         INSERT INTO _Lab_LIS_H (
           vc_noTrans, vc_noLab, vc_namaPasien, vc_noRm, vc_tglLahir, vc_jnskelamin,
-          vc_dokterPengantar, vc_ruang, vc_alamat, vc_tglPeriksa, vc_tglSelesai, dt_created_at
+          vc_dokterPengantar, vc_user_release,vc_id_practitioner, vc_ruang, vc_alamat, vc_tglPeriksa, vc_tglSelesai, dt_created_at
         ) VALUES (
           @no_trans, @no_lab, @nama, @no_rm, @lahir_tgl, @jnskelamin,
-          @dokter_pengantar, @ruang, @address, @tgl_periksa, @selesai, GETDATE()
+          @dokter_pengantar, @user_release, @id_practitioner, @ruang, @address, @tgl_periksa, @selesai, GETDATE()
         )
       `);
 
@@ -160,6 +162,8 @@ export const findByNoTrans = async (
       lahir_tgl: header.vc_tglLahir,
       jnskelamin: header.vc_jnskelamin,
       dokter_pengantar: header.vc_dokterPengantar,
+      user_release: header.vc_user_release,
+      id_practitioner: header.vc_id_practitioner,
       ruang: header.vc_ruang,
       address: header.vc_alamat,
       tgl_periksa: header.vc_tglPeriksa,
