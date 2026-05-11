@@ -21,7 +21,7 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-const apiPrefix = env === "production" ? "/api-lis/prod" : "/api-lis/dev";
+const apiPrefix = env === "production" ? "/prod" : "/dev";
 app.use(`${apiPrefix}`, lisRoutes);
 
 app.get("/", (req, res) => {
