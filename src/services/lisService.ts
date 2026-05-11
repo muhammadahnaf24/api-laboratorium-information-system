@@ -86,8 +86,8 @@ export const createLIS = async (data: IHeaderLIS) => {
         item.grup || "",
         item.code_loinc || "",
         item.display_loinc || "",
-        item.code_snomed || "",
-        item.display_snomed || "",
+        // item.code_snomed || "",
+        // item.display_snomed || "",
       );
     }
 

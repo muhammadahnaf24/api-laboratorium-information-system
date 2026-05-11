@@ -9,8 +9,8 @@ export const DataLISSchema = z.object({
   grup: z.string(),
   code_loinc: z.string(),
   display_loinc: z.string(),
-  code_snomed: z.string(),
-  display_snomed: z.string(),
+  // code_snomed: z.string(),
+  // display_snomed: z.string(),
 });
 
 export const HeaderLISSchema = z.object({
